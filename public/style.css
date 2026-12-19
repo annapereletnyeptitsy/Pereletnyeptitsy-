@@ -32,3 +32,5 @@ dialog form button{margin:0 0 10px auto;width:44px;background:white;font-size:21
 dialog img{max-height:53dvh;margin:0 auto 15px}
 .chip{min-height:44px}
 @media(max-height:500px){.flying .ticket-head,.flying .ticket-bottom{display:none}.visual.flying{padding:10px}.flying .map-area{min-height:0}}
+
+#tips{background:#fffdf6;padding:22px;border-radius:20px;margin:0 0 34px;line-height:1.55}#tips a{text-decoration:underline;text-underline-offset:3px}#tips h4{margin:0 0 10px;font-size:21px}#travel{margin-bottom:14px}#credits{margin-top:16px;font-size:14px;color:#565044}#credits:empty{display:none}#fact{margin-bottom:18px}
